@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kushala Portfolio</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#eef2f7;
+padding:30px;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+display:flex;
+background:#fff;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.sidebar{
+width:320px;
+background:#1e3a8a;
+color:#fff;
+padding:30px;
+text-align:center;
+}
+
+.profile{
+width:170px;
+height:170px;
+border-radius:50%;
+border:5px solid white;
+object-fit:cover;
+margin-bottom:20px;
+}
+
+.sidebar h2{
+font-size:25px;
+margin-bottom:8px;
+}
+
+.role{
+font-size:15px;
+opacity:.9;
+margin-bottom:20px;
+}
+
+.sidebar hr{
+margin:20px 0;
+border:.5px solid rgba(255,255,255,.4);
+}
+
+.contact p{
+margin:12px 0;
+font-size:15px;
+text-align:left;
+}
+
+.contact i{
+margin-right:10px;
+width:20px;
+}
+
+.links a{
+display:block;
+text-decoration:none;
+color:white;
+margin:15px 0;
+transition:.3s;
+}
+
+.links a:hover{
+padding-left:10px;
+color:#ffd54f;
+}
+
+.main{
+flex:1;
+padding:35px;
+}
+
+/* Hide radio buttons */
+
+input[type=radio]{
+display:none;
+}
+
+/* Tabs */
+
+.tab-buttons{
+display:flex;
+gap:10px;
+margin-bottom:25px;
+flex-wrap:wrap;
+}
+
+.tab-buttons label{
+padding:12px 22px;
+background:#dbeafe;
+border-radius:8px;
+cursor:pointer;
+font-weight:bold;
+transition:.3s;
+}
+
+.tab-buttons label:hover{
+background:#2563eb;
+color:white;
+}
+
+.content{
+display:none;
+animation:fade .5s;
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(10px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+#about:checked~.tab-buttons label[for="about"],
+#education:checked~.tab-buttons label[for="education"],
+#skills:checked~.tab-buttons label[for="skills"],
+#projects:checked~.tab-buttons label[for="projects"],
+#contact:checked~.tab-buttons label[for="contact"]{
+
+background:#2563eb;
+color:white;
+
+}
+
+#about:checked~#about-content{
+display:block;
+}
+
+#education:checked~#education-content{
+display:block;
+}
+
+#skills:checked~#skills-content{
+display:block;
+}
+
+#projects:checked~#projects-content{
+display:block;
+}
+
+#contact:checked~#contact-content{
+display:block;
+}
+
+.card{
+background:#f8fafc;
+padding:20px;
+margin:20px 0;
+border-left:6px solid #2563eb;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#1e3a8a;
+}
+
+.skill-list{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+margin-top:15px;
+margin-bottom:20px;
+list-style:none;
+}
+
+.skill-list li{
+background:#2563eb;
+color:white;
+padding:10px 18px;
+border-radius:25px;
+}
+
+@media(max-width:900px){
+
+.container{
+flex-direction:column;
+}
+
+.sidebar{
+width:100%;
+}
+
+.tab-buttons{
+justify-content:center;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="sidebar">
+
+<img src="profile.jpg" class="profile">
+
+<h2>Mudiam Lakshmi Kushala</h2>
+
+<p class="role">
+Computer Science & Machine Learning Student
+</p>
+
+<hr>
+
+<div class="contact">
+
+<p>
+<i class="fa-solid fa-envelope"></i>
+mudiamkushala@gmail.com
+</p>
+
+<p>
+<i class="fa-solid fa-phone"></i>
++91 6305725313
+</p>
+
+<p>
+<i class="fa-solid fa-location-dot"></i>
+Kurnool, Andhra Pradesh
+</p>
+
+</div>
+
+<hr>
+
+<div class="links">
+
+<a href="#">
+<i class="fab fa-linkedin"></i>
+LinkedIn
+</a>
+
+<a href="#">
+<i class="fab fa-github"></i>
+GitHub
+</a>
+
+<a href="#">
+<i class="fa-solid fa-file"></i>
+Resume
+</a>
+
+</div>
+
+</div>
+
+<div class="main">
+
+<input type="radio" name="tabs" id="about" checked>
+<input type="radio" name="tabs" id="education">
+<input type="radio" name="tabs" id="skills">
+<input type="radio" name="tabs" id="projects">
+<input type="radio" name="tabs" id="contact">
+
+<div class="tab-buttons">
+
+<label for="about">About</label>
+
+<label for="education">Education</label>
+
+<label for="skills">Skills</label>
+
+<label for="projects">Projects</label>
+
+<label for="contact">Contact</label>
+
+</div>
+
+<div id="about-content" class="content">
+
+<h1>About Me</h1>
+
+<br>
+
+<p>
+
+I am a third-year B.Tech student pursuing Computer Science and Machine Learning at G. Pulla Reddy Engineering College. I have a strong interest in software development, web technologies, and Artificial Intelligence. I enjoy learning new programming languages, building practical projects, and continuously improving my technical skills. I am passionate about solving real-world problems through technology and aspire to build innovative software solutions.
+
+</p>
+
+</div>
+
+<div id="education-content" class="content">
+
+<h1>Education</h1>
+
+<div class="card">
+
+<h3>B.Tech</h3>
+
+<p>G. Pulla Reddy Engineering College</p>
+
+<p>Computer Science & Machine Learning</p>
+
+<p>CGPA : 8.95</p>
+
+</div>
+
+<div class="card">
+
+<h3>Intermediate</h3>
+
+<p>Sri Chaitanya Junior College</p>
+
+<p>Percentage : 98.1%</p>
+
+</div>
+
+<div class="card">
+
+<h3>SSC</h3>
+
+<p>Sri Chaitanya Techno Curriculum School</p>
+
+<p>Percentage : 97.3%</p>
+
+</div>
+
+</div>
+<!-- SKILLS -->
+
+<div id="skills-content" class="content">
+
+<h1>Skills</h1>
+
+<ul class="skill-list">
+
+<li>C</li>
+<li>Java</li>
+<li>Python</li>
+<li>HTML</li>
+<li>CSS</li>
+
+</ul>
+
+<h2>Languages</h2>
+
+<ul class="skill-list">
+
+<li>English</li>
+<li>Telugu</li>
+
+</ul>
+
+<h2>Certifications</h2>
+
+<ul class="skill-list">
+
+<li>Infosys Springboard - Java</li>
+<li>Infosys Springboard - Python</li>
+
+</ul>
+
+</div>
+
+<!-- PROJECTS -->
+
+<div id="projects-content" class="content">
+
+<h1>Projects</h1>
+
+<div class="card">
+
+<h3>SmartAgri – AI Based Crop Recommendation</h3>
+
+<p>
+
+Developed a web application that recommends suitable crops based on soil and weather conditions using Machine Learning concepts.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Student Management System</h3>
+
+<p>
+
+Created a Java application to manage student records, attendance and academic information using object-oriented programming concepts.
+
+</p>
+
+</div>
+
+</div>
+
+<!-- CONTACT -->
+
+<div id="contact-content" class="content">
+
+<h1>Contact</h1>
+
+<div class="card">
+
+<p>
+
+<i class="fa-solid fa-envelope"></i>
+
+<b>Email:</b>
+
+mudiamkushala@gmail.com
+
+</p>
+
+<br>
+
+<p>
+
+<i class="fa-solid fa-phone"></i>
+
+<b>Phone:</b>
+
++91 6305725313
+
+</p>
+
+<br>
+
+<p>
+
+<i class="fa-solid fa-location-dot"></i>
+
+<b>Location:</b>
+
+Kurnool, Andhra Pradesh
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
